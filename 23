@@ -1,0 +1,9 @@
+#include <iostream>
+using namespace std;
+int main()
+{                                سوال10فصل4
+int x,i=0;
+cin>>x;
+while((i*i)<=x)i++;
+cout<<i-1;
+}//and of main
